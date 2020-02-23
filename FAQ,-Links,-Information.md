@@ -1,6 +1,7 @@
-LINK TO YOUTUBE
+LINK TO PROJECT DEMO
 https://youtu.be/f_4qUgM3u-A
-LINK TO DESIGN
+
+LINK TO PROTOTYPE DEMO
 https://www.youtube.com/watch?v=1dyIC1lAARM
 
 PEAR FAQ:
